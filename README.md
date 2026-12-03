@@ -1,5 +1,4 @@
-[luxe-store-rd (1).html](https://github.com/user-attachments/files/35772745/luxe-store-rd.1.html)
-<!DOCTYPE html>
+
 <html lang="es">
 <head>
 <meta charset="UTF-8">
